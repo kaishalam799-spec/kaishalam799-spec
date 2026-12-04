@@ -13,4 +13,4 @@
 **Other:** HMI/SCADA · Servo drives · Machine vision · C · Python · Linux
 
 ### 📫 Reach me
-📧 kaishalam799@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaish_Alam-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaish-alam-08400a241) [![Email](https://img.shields.io/badge/Email-kaishalam799@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:kaishalam799@gmail.com)
